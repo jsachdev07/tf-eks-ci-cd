@@ -19,6 +19,7 @@ all the steps are done on jenkins vm except step 8 and 9 (8 and 9 will be done o
 11. install kubectl on jenkins 
 12. install gcloud cli and google-cloud-sdk-gke-gcloud-auth-plugin on jenkins 
 13. install docker pipeline plugin and restart jenkins
+14. Enable cloud resource manager API on GCP 
 
 
 
@@ -94,9 +95,9 @@ sudo tee /etc/apt/sources.list.d/google-cloud-sdk.list
 sudo apt-get update
 
 sudo apt-get install google-cloud-cli -y
-sudo apt-get install google-cloud-sdk-gke-gcloud-auth-plugin -y
+sudo apt-get install google-cloud-cli-gke-gcloud-auth-plugin -y
 
-gcloud command to interact with GKE --> gcloud uses google-cloud-sdk-gke-gcloud-auth-plugin
+gcloud command to interact with GKE --> gcloud uses google-cloud-cli-gke-gcloud-auth-plugin
 
 ========================================================================================
 ========================================================================================
